@@ -1,0 +1,13 @@
+{
+  "username": "eduhbarb",
+  "birthday": "2003-06-01",
+  "timezone": "America/Sao_Paulo",
+  "os": "Windows 11",
+  "ide": "Orca, Openchamber, T3",
+  "stack": "Python, JavaScript",
+  "languages": "English, Portuguese, Spanish",
+  "hobbies": "Comics, Drawing",
+  "exclude_commit_repositories": [
+    "eduhbarb/eduhbarb"
+  ]
+}
