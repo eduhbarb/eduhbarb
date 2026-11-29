@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="452" viewBox="0 0 1040 452" role="img" aria-labelledby="title description">
   <title id="title">eduhbarb - terminal profile card</title>
-  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 5 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 37 commits, 2 followers, 24,892 lines added and 6,677 lines removed. Last updated 2026-11-28.</desc>
+  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 5 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-11-29.</desc>
   <style>
     text {
       font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
@@ -81,16 +81,16 @@
   <text x="1014" y="328" class="val" text-anchor="end">3</text>
   <text x="432" y="358" class="key">Commits:</text>
   <text x="508.8" y="358" class="dots" xml:space="preserve">..................</text>
-  <text x="706" y="358" class="val" text-anchor="end">37</text>
+  <text x="706" y="358" class="val" text-anchor="end">39</text>
   <text x="740" y="358" class="key">Followers:</text>
   <text x="836.0" y="358" class="dots" xml:space="preserve">.................</text>
   <text x="1014" y="358" class="val" text-anchor="end">2</text>
   <text x="432" y="388" class="key">Lines changed:</text>
   <text x="566.4" y="388" class="dots" xml:space="preserve">..............................</text>
-  <text x="860.4" y="388" class="add">+24,892</text>
+  <text x="860.4" y="388" class="add">+25,062</text>
   <text x="927.6" y="388" class="dots" xml:space="preserve"> / </text>
-  <text x="956.4" y="388" class="del">-6,677</text>
+  <text x="956.4" y="388" class="del">-8,046</text>
 
   <!-- Footer -->
-  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-11-28</text>
+  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-11-29</text>
 </svg>
