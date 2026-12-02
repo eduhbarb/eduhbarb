@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="452" viewBox="0 0 1040 452" role="img" aria-labelledby="title description">
   <title id="title">eduhbarb - terminal profile card</title>
-  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 5 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-11-30.</desc>
+  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 6 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-12-01.</desc>
   <style>
     text {
       font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
@@ -56,7 +56,7 @@
   <text x="1014" y="88" class="val" text-anchor="end">Windows 11</text>
   <text x="432" y="118" class="key">Uptime:</text>
   <text x="499.2" y="118" class="dots" xml:space="preserve">...................................</text>
-  <text x="1014" y="118" class="val" text-anchor="end">23 years, 5 months</text>
+  <text x="1014" y="118" class="val" text-anchor="end">23 years, 6 months</text>
   <text x="432" y="148" class="key">IDE:</text>
   <text x="470.4" y="148" class="dots" xml:space="preserve">...................................</text>
   <text x="1014" y="148" class="val" text-anchor="end">Orca, Openchamber, T3</text>
@@ -92,5 +92,5 @@
   <text x="956.4" y="388" class="del">-8,046</text>
 
   <!-- Footer -->
-  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-11-30</text>
+  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-12-01</text>
 </svg>
