@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="452" viewBox="0 0 1040 452" role="img" aria-labelledby="title description">
   <title id="title">eduhbarb - terminal profile card</title>
-  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 6 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-12-06.</desc>
+  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 6 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-12-07.</desc>
   <style>
     text {
       font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
@@ -92,5 +92,5 @@
   <text x="956.4" y="388" class="del">-8,046</text>
 
   <!-- Footer -->
-  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-12-06</text>
+  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-12-07</text>
 </svg>
