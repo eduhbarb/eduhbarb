@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="452" viewBox="0 0 1040 452" role="img" aria-labelledby="title description">
   <title id="title">eduhbarb - terminal profile card</title>
-  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 6 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 7 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-12-27.</desc>
+  <desc id="description">Terminal-style profile card for eduhbarb. Operating system: Windows 11. Uptime: 23 years, 6 months. IDE: Orca, Openchamber, T3. Stack: Python, JavaScript. Languages: English, Portuguese, Spanish. Hobbies: Comics, Drawing. GitHub stats: 8 public repositories, 3 stars, 39 commits, 2 followers, 25,062 lines added and 8,046 lines removed. Last updated 2026-12-28.</desc>
   <style>
     text {
       font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
@@ -75,7 +75,7 @@
   <line x1="556.8" y1="285" x2="1014" y2="285" stroke="#616e7f" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="432" y="328" class="key">Repos:</text>
   <text x="489.6" y="328" class="dots" xml:space="preserve">.....................</text>
-  <text x="706" y="328" class="val" text-anchor="end">7</text>
+  <text x="706" y="328" class="val" text-anchor="end">8</text>
   <text x="740" y="328" class="key">Stars:</text>
   <text x="797.6" y="328" class="dots" xml:space="preserve">.....................</text>
   <text x="1014" y="328" class="val" text-anchor="end">3</text>
@@ -92,5 +92,5 @@
   <text x="956.4" y="388" class="del">-8,046</text>
 
   <!-- Footer -->
-  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-12-27</text>
+  <text x="1014" y="430" class="meta" text-anchor="end">Updated 2026-12-28</text>
 </svg>
